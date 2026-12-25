@@ -18,5 +18,4 @@ around each client's needs.
 ## Collaborate With Us
 Have a project in mind? Reach out to discuss your requirements.
 
-- Email: [Your business email]
-- Website: [Your website URL]
+
